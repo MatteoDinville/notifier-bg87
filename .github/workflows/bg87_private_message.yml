@@ -2,7 +2,7 @@ name: BG87 Private messages notifier
 
 on:
   schedule:
-    - cron: "*/20 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 jobs:
