@@ -3,11 +3,11 @@ const axios = require("axios");
 const cheerio = require("cheerio");
 
 const FORUM_LINKS = {
-	"Entrée matos 2025-2026": "https://www.bg87.com/forum/146",
-	"Déplacements 2025-2026": "https://www.bg87.com/forum/147",
-	"Permanence stade 2025-2026": "https://www.bg87.com/forum/148",
-	"Divers 2025-2026": "https://www.bg87.com/forum/149",
-	"Vie de La Tribune 2025-2026": "https://www.bg87.com/forum/150"
+	"Entrée matos 2026-2027": "https://www.bg87.com/forum/146",
+	"Déplacements 2026-2027": "https://www.bg87.com/forum/147",
+	"Permanence stade 2026-2027": "https://www.bg87.com/forum/148",
+	"Divers 2026-2027": "https://www.bg87.com/forum/149",
+	"Vie de La Tribune 2026-2027": "https://www.bg87.com/forum/150"
 };
 
 if (!process.env.TELEGRAM_CHAT_ID) {
@@ -174,11 +174,11 @@ async function checkForumMessages(htmlData) {
 	const lastMessages = await getLastMessageDetails(htmlData);
 
 	const kopHeader = $('th.category')
-		.filter((i, el) => $(el).text().includes('KOP 2025/2026'))
+		.filter((i, el) => $(el).text().includes('KOP 2026/2027'))
 		.first();
 
 	if (!kopHeader.length) {
-		console.log("⚠️ Section 'KOP 2025/2026' non trouvée");
+		console.log("⚠️ Section 'KOP 2026/2027' non trouvée");
 		return;
 	}
 
