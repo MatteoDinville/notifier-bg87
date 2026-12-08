@@ -2,7 +2,7 @@ name: BG87 Forum message notifier
 
 on:
   schedule:
-  - cron: "*/30 * * * *"
+  - cron: '17,47 * * * *'
   workflow_dispatch:
 
 jobs:
